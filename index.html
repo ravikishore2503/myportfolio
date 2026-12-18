@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a0f1f">
+<meta name="description" content="Ravi Kishore Karri is a QA Automation Engineer with 5+ years of experience in financial market data, real-time streaming systems, pharmaceutical software, Java, Selenium and API testing.">
+<title>Ravi Kishore Karri | QA Automation Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#eef2ff;--soft:#b4bddb;--dim:#8590b3;--mint:#5eead4;--violet:#a78bfa;
+--glass:rgba(255,255,255,.07);--glass-2:rgba(255,255,255,.11);--edge:rgba(255,255,255,.16);
+--display:"Sora","Segoe UI",system-ui,sans-serif;--body:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
+body{margin:0;color:var(--ink);background:#0a0f1f;font:400 1.02rem/1.7 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--mint)}
+:focus-visible{outline:2px solid var(--mint);outline-offset:3px;border-radius:6px}
+
+/* Fixed background: gradient, blurred light, and large faint words that sit behind the glass */
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:radial-gradient(120% 90% at 15% 0%,#1b2352 0%,#0a0f1f 55%),#0a0f1f}
+.orb{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55}
+.o1{width:38rem;height:38rem;background:#5b4bd6;top:-10rem;left:-8rem}
+.o2{width:30rem;height:30rem;background:#14b8a6;top:35%;right:-8rem;opacity:.4}
+.o3{width:26rem;height:26rem;background:#3b6df0;bottom:-8rem;left:25%;opacity:.45}
+.qa-logos{position:absolute;inset:0;pointer-events:none}
+.qa-logo{position:absolute;width:clamp(4.5rem,8vw,7.5rem);height:clamp(4.5rem,8vw,7.5rem);object-fit:contain;opacity:.24;filter:grayscale(1) brightness(1.8) drop-shadow(0 0 18px rgba(167,139,250,.42))}
+.q1{top:10%;left:9%;transform:rotate(-12deg)}
+.q2{top:17%;right:13%;transform:rotate(10deg)}
+.q3{top:43%;left:3%;transform:rotate(8deg)}
+.q4{top:57%;right:5%;transform:rotate(-9deg)}
+.q5{bottom:12%;left:24%;transform:rotate(12deg)}
+.q6{bottom:9%;right:25%;transform:rotate(-8deg)}
+.q7{top:72%;left:70%;transform:rotate(7deg)}
+.qa-mark{position:absolute;top:35%;right:30%;width:5rem;height:5rem;border:2px solid rgba(94,234,212,.3);border-radius:16px;display:grid;place-content:center;text-align:center;color:rgba(94,234,212,.48);font:700 1.05rem/1.05 var(--display);transform:rotate(10deg);opacity:.55}
+@media(max-width:600px){.qa-logo{width:4.2rem;height:4.2rem;opacity:.16}.q3{left:1%}.q4{right:1%}.qa-mark{right:12%;top:42%}}
+@media(prefers-reduced-motion:no-preference){.o1{animation:drift 22s ease-in-out infinite alternate}.o2{animation:drift 28s ease-in-out infinite alternate-reverse}}
+@keyframes drift{to{transform:translate(60px,40px)}}
+
+.wrap{max-width:70rem;margin:0 auto;padding:0 1.25rem}
+.skip{position:absolute;left:-999px;background:var(--mint);color:#04211c;padding:.5rem 1rem;z-index:50}
+.skip:focus{left:0}
+
+.glass{background:var(--glass);border:1px solid var(--edge);border-radius:24px;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 20px 50px -20px rgba(0,0,0,.6);-webkit-backdrop-filter:blur(22px) saturate(160%);backdrop-filter:blur(22px) saturate(160%)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.glass{background:rgba(24,30,64,.92)}}
+@media(prefers-reduced-transparency:reduce){.glass{background:rgba(24,30,64,.96);backdrop-filter:none;-webkit-backdrop-filter:none}}
+
+.nav{position:sticky;top:.75rem;z-index:30;margin:.75rem auto 0;max-width:70rem;padding:0 1.25rem}
+.nav .glass{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.6rem 1.1rem;border-radius:24px;flex-wrap:wrap}
+.nav-actions{display:flex;align-items:center;gap:1rem}
+.menu-toggle{display:none;border:1px solid var(--edge);background:var(--glass-2);color:var(--ink);border-radius:999px;padding:.45rem .8rem;font:600 .9rem var(--body);cursor:pointer}
+.logo{font:600 .98rem var(--display);color:var(--ink);text-decoration:none}
+.nav ul{display:flex;gap:1.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav ul a{color:var(--soft);text-decoration:none;font-size:.9rem;font-weight:500;transition:color .2s}
+.nav ul a:hover{color:#fff}
+@media(max-width:760px){
+  .nav{top:.35rem}
+  .nav .glass{border-radius:18px}
+  .nav-actions{width:100%;justify-content:space-between}
+  .menu-toggle{display:inline-block}
+  .nav ul{display:none;width:100%;flex-direction:column;gap:.2rem;padding:.25rem 0 .4rem}
+  .nav ul.open{display:flex}
+  .nav ul a{display:block;padding:.45rem .2rem}
+}
+
+.hero{padding:3.5rem 0 2rem}
+.hero .glass{padding:clamp(1.75rem,5vw,4rem)}
+.kicker{display:inline-block;font-size:.88rem;font-weight:500;color:var(--soft);border:1px solid var(--edge);background:var(--glass);border-radius:999px;padding:.3rem .9rem;margin:0 0 1.5rem}
+h1{font:700 clamp(2.6rem,8vw,5.6rem)/1.02 var(--display);letter-spacing:-.04em;margin:0 0 1.25rem}
+.tag{font:600 clamp(1.25rem,2.8vw,1.9rem)/1.3 var(--display);letter-spacing:-.02em;margin:0 0 1rem;max-width:40rem}
+.grad{background:linear-gradient(100deg,var(--mint),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.stack{color:var(--soft);max-width:40rem;margin:0 0 2rem}
+.row{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+.btn{display:inline-block;padding:.85rem 1.5rem;border-radius:999px;font-weight:600;text-decoration:none;color:#06211d;background:linear-gradient(100deg,var(--mint),#8be9d8);box-shadow:0 10px 30px -10px rgba(94,234,212,.7);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-ghost{color:var(--ink);background:var(--glass-2);border:1px solid var(--edge);box-shadow:none}
+.domain-wrap{margin-top:2.25rem}
+.domain-wrap>small{display:block;color:var(--dim);font-size:.85rem;margin:0 0 .7rem .15rem}
+.domain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;max-width:56rem}
+.domain{padding:1.1rem 1.3rem;border-radius:16px;background:var(--glass);border:1px solid var(--edge);min-width:0}
+.domain h2{font:600 1.05rem/1.35 var(--display);margin:0;color:var(--ink)}
+.domain p{margin:.4rem 0 0;color:var(--soft);font-size:.92rem;line-height:1.5}
+@media(max-width:640px){.domain-grid{grid-template-columns:1fr}}
+
+section{padding:2.5rem 0}
+h2{font:700 clamp(1.8rem,4.2vw,2.8rem)/1.1 var(--display);letter-spacing:-.03em;margin:0 0 1.5rem}
+.about{display:grid;grid-template-columns:1fr 1.1fr;gap:2.5rem;padding:clamp(1.75rem,4vw,3rem)}
+.about h2{margin:0}
+.about p{color:var(--soft);margin:0 0 1rem}
+.pillars{list-style:none;margin:1.25rem 0;padding:0;display:grid;gap:.7rem}
+.pillars li{padding:.8rem 1.1rem;border-radius:14px;background:var(--glass-2);border:1px solid var(--edge);font:600 1.02rem var(--display);color:var(--ink)}
+@media(max-width:820px){.about{grid-template-columns:1fr;gap:1.25rem}}
+
+.tabs{display:inline-flex;flex-wrap:wrap;gap:.25rem;padding:.3rem;border-radius:999px;margin-bottom:1.25rem}
+.tabs button{font:500 .92rem var(--body);color:var(--soft);background:none;border:0;border-radius:999px;padding:.5rem 1.1rem;cursor:pointer;transition:background .2s,color .2s}
+.tabs button:hover{color:#fff}
+.tabs button[aria-pressed=true]{background:rgba(255,255,255,.16);color:#fff}
+.projects{display:grid;gap:1rem}
+.proj[hidden]{display:none}
+.proj summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:.3rem 1.5rem;padding:1.6rem 1.75rem}
+.proj summary::-webkit-details-marker{display:none}
+.kind{grid-column:1/-1;font-size:.88rem;font-weight:600;color:var(--mint)}
+.proj h3{margin:0;font:600 clamp(1.3rem,2.8vw,1.8rem)/1.2 var(--display);letter-spacing:-.02em}
+.when{align-self:center;color:var(--dim);font-size:.9rem;text-align:right}
+.sum{grid-column:1/-1;margin:.35rem 0 0;color:var(--soft);max-width:44rem}
+.toggle{grid-column:1/-1;margin-top:.5rem;font-weight:600;font-size:.92rem;color:var(--ink)}
+.t2,.proj[open] .t1{display:none}.proj[open] .t2{display:inline}
+.detail{padding:0 1.75rem 1.75rem;border-top:1px solid var(--edge)}
+.detail h4{font:600 .95rem var(--body);color:var(--dim);margin:1.25rem 0 .5rem}
+.detail ul{margin:0 0 1rem;padding-left:1.15rem;color:var(--soft);max-width:46rem}
+.detail li{margin-bottom:.4rem}
+.tools{margin:0;color:var(--dim);font-size:.92rem}
+@media(max-width:640px){.proj summary{grid-template-columns:1fr}.when{text-align:left}}
+
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.skill{padding:1.5rem}
+.skill h3{margin:0 0 .5rem;font:600 1.05rem var(--display);color:var(--mint)}
+.skill p{margin:0;color:var(--soft);font-size:.95rem}
+.skill .note{display:block;margin-top:.55rem;color:var(--dim);font-size:.82rem}
+@media(max-width:900px){.skills{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.skills{grid-template-columns:1fr}}
+
+.jobs{display:grid;gap:1rem}
+.job{display:grid;grid-template-columns:13rem 1fr;gap:1.5rem;padding:1.5rem 1.75rem}
+.job .d{color:var(--dim);font-size:.92rem;padding-top:.2rem}
+.job h3{margin:0;font:600 1.25rem/1.25 var(--display)}
+.job p{margin:.15rem 0 0;color:var(--soft)}
+@media(max-width:640px){.job{grid-template-columns:1fr;gap:.2rem}}
+
+.edu{padding:1.75rem}
+.edu h3{margin:0 0 .3rem;font:600 1.25rem/1.3 var(--display);max-width:38rem}
+.edu p{margin:0;color:var(--soft)}
+.contact{padding:clamp(2rem,6vw,4rem);text-align:center;margin-bottom:1rem}
+.contact h2{margin-bottom:.75rem}
+.contact p{color:var(--soft);max-width:30rem;margin:0 auto 1.75rem}
+.contact .contact-email{margin:1.25rem auto 0;font-size:.95rem}
+.contact .contact-email a{color:var(--mint);text-decoration:none}
+.contact .contact-email a:hover{text-decoration:underline}
+footer{padding:1.5rem 0 2.5rem;color:var(--dim);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+footer a{color:var(--soft)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+  <div class="qa-logos">
+    <img class="qa-logo q1" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" alt="">
+    <img class="qa-logo q2" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="">
+    <img class="qa-logo q3" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="">
+    <img class="qa-logo q4" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-line.svg" alt="">
+    <img class="qa-logo q5" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="">
+    <img class="qa-logo q6" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cucumber/cucumber-plain.svg" alt="">
+    <img class="qa-logo q7" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maven/maven-original.svg" alt="">
+    <span class="qa-mark q8">TEST<br>NG</span>
+  </div>
+</div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav"><div class="glass">
+  <div class="nav-actions">
+    <a class="logo" href="#top">Ravi Kishore Karri</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">Menu</button>
+  </div>
+  <nav aria-label="Main navigation"><ul id="primary-menu">
+    <li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li>
+  </ul></nav>
+</div></header>
+
+<main id="main">
+    <div class="hero" id="top">
+        <div class="wrap">
+            <div class="glass">
+
+                <p class="kicker">5+ years of QA experience · Hyderabad, India</p>
+
+                <h1>QA Automation Engineer</h1>
+
+                <p class="tag">
+                    Building reliable automation and quality into every release.
+                </p>
+
+                <p class="stack">
+                    Java · Selenium WebDriver · TestNG · API Testing · RestAssured · Jenkins · Playwright (learning)
+                </p>
+
+                <div class="row">
+                    <a class="btn btn-ghost" href="https://www.linkedin.com/in/ravikishore-karri-741b1a24a/"
+                       target="_blank" rel="noopener">Connect on LinkedIn</a>
+
+                    <a class="btn btn-ghost" href="#projects">View projects</a>
+                </div>
+
+                <div class="domain-wrap" aria-label="Domain expertise">
+                    <small>DOMAIN EXPERTISE</small>
+                    <div class="domain-grid">
+                        <article class="domain">
+                            <h2>Financial Market Data &amp; Real-Time Streaming Systems</h2>
+                            <p>Market data validation, exchange feeds, streaming APIs, and toolkit testing.</p>
+                        </article>
+                        <article class="domain">
+                            <h2>Pharmaceutical Enterprise Applications</h2>
+                            <p>Quality Management Systems (QMS), Document Management Systems (DMS), and regulated workflows.</p>
+                        </article>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</main>
+    <section id="about">
+        <div class="wrap">
+            <div class="glass about">
+                <h2>Quality isn’t accidental. It’s <span class="grad">engineered.</span></h2>
+                <div>
+                    <p>I’m a QA Automation Engineer with 5+ years of experience in software quality assurance, specializing in Java, Selenium WebDriver, TestNG, API testing, and test automation.</p>
+                    <ul class="pillars">
+                        <li>Building reliable automation frameworks</li>
+                        <li>Catching issues early</li>
+                        <li>Keeping releases smooth</li>
+                    </ul>
+                    <p>At FactSet, I work on real-time financial market data applications, including Level 1 and Level 2 data validation, EDF toolkits, streaming APIs, and automation testing. Previously, at Caliber Technologies, I worked on pharmaceutical enterprise applications covering Quality Management and Document Management. My experience there included automation testing as well as an earlier period of manual testing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="wrap">
+            <h2>Projects</h2>
+            <div class="tabs glass" role="group" aria-label="Filter projects by type">
+                <button type="button" data-f="all" aria-pressed="true">All projects</button>
+                <button type="button" data-f="automation" aria-pressed="false">Automation testing</button>
+                <button type="button" data-f="manual" aria-pressed="false">Manual testing</button>
+            </div>
+            <div class="projects">
+                <details class="proj glass" data-t="automation">
+                    <summary>
+                        <span class="kind">Automation testing · FactSet</span><h3>Level 1 and Level 2 Market Data</h3><span class="when">March 2025 - Present</span>
+                        <span class="sum">Quality assurance for real-time market data applications, including live market-data streams, APIs, and FactSet toolkit components. Role: Product Specialist - RealTime QA.</span>
+                        <span class="toggle"><span class="t1">Show details</span><span class="t2">Hide details</span></span>
+                    </summary>
+                    <div class="detail">
+                        <h4>What I did</h4>
+                        <ul>
+                            <li>Built Java-based automation for toolkit and streaming-data validation.</li>
+                            <li>Level 1 applications: EDF, BDF. Level 2 applications: MBP, MBO.</li>
+                            <li>Validated Bid, Ask, Last Trade Price, Trade Volume, market depth, order book data, exchange feed behavior, API response structure, and business logic.</li>
+                            <li>Automated functional and regression scenarios and maintained reusable automation utilities, test data components, and reporting.</li>
+                        </ul>
+                        <p class="tools">Tools: Java, TestNG, Postman, Jenkins, Maven, Git</p>
+                    </div>
+                </details>
+                <details class="proj glass" data-t="automation">
+                    <summary>
+                        <span class="kind">Automation testing · Caliber Technologies</span><h3>Caliber Epiq</h3><span class="when">Nov 2021 - February 2025</span>
+                        <span class="sum">Automation testing for an integrated Quality, Learning, and Document Management platform used by pharmaceutical organizations.</span>
+                        <span class="toggle"><span class="t1">Show details</span><span class="t2">Hide details</span></span>
+                    </summary>
+                    <div class="detail">
+                        <h4>What I did</h4>
+                        <ul>
+                            <li>Created functional, regression, and cross-browser automation using hybrid, data-driven, and BDD/Cucumber approaches.</li>
+                            <li>Used Page Object Model and Page Factory, and handled dynamic elements with XPath.</li>
+                            <li>Integrated regression execution with Jenkins and Maven; performed API and web services testing using Postman.</li>
+                        </ul>
+                        <p class="tools">Tools: Selenium WebDriver, Java, TestNG, Cucumber, Jenkins, Maven, Postman, Git, Azure DevOps/TFS</p>
+                    </div>
+                </details>
+                <details class="proj glass" data-t="manual">
+                    <summary>
+                        <span class="kind">Manual testing · Caliber Technologies</span><h3>Caliber DMS</h3><span class="when">April 2021 - Oct 2021</span>
+                        <span class="sum">Manual testing for a Document Management System designed for pharmaceutical use in an FDA 21 CFR Part 11 regulated environment.</span>
+                        <span class="toggle"><span class="t1">Show details</span><span class="t2">Hide details</span></span>
+                    </summary>
+                    <div class="detail">
+                        <h4>What I did</h4>
+                        <ul>
+                            <li>Performed functional, regression, system, integration, GUI, and compatibility testing.</li>
+                            <li>Prepared test scenarios, cases, and plans from requirements.</li>
+                            <li>Managed defect reporting, tracking, retesting, and closure; prioritized issues by severity and business impact.</li>
+                            <li>Supported UAT, issue triage, root cause analysis, and impact analysis.</li>
+                        </ul>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="wrap">
+            <h2>Skills</h2>
+            <div class="skills">
+                <div class="skill glass"><h3>Programming</h3><p>Core Java</p></div>
+                <div class="skill glass"><h3>UI Automation</h3><p>Selenium WebDriver, TestNG, Cucumber, Page Object Model, hybrid and data-driven frameworks, cross-browser testing</p><span class="note">Playwright with TypeScript — currently learning</span></div>
+                <div class="skill glass"><h3>API Testing</h3><p>Postman, REST API testing, RestAssured</p></div>
+                <div class="skill glass"><h3>CI/CD and Build</h3><p>Jenkins, Maven, Git</p></div>
+                <div class="skill glass"><h3>Testing</h3><p>Functional, regression, integration, system, end-to-end, smoke, sanity, exploratory, compatibility, and release testing</p></div>
+                <div class="skill glass"><h3>Test and Defect Management</h3><p>JIRA, Azure DevOps/TFS, STLC, defect lifecycle, test planning, test case design, test execution, RTM, root cause analysis</p></div>
+                <div class="skill glass"><h3>Methods</h3><p>Agile/Scrum, Waterfall, SDLC</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="wrap">
+            <h2>Experience</h2>
+            <div class="jobs">
+                <div class="job glass"><span class="d">March 2025 - Present</span><div><h3>Product Specialist - RealTime QA</h3><p>FactSet Research Systems Inc.</p></div></div>
+                <div class="job glass"><span class="d">April 2021 - February 2025</span><div><h3>Senior Software QA Engineer</h3><p>Caliber Technologies Private Limited</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="wrap">
+            <h2>Education</h2>
+            <div class="edu glass"><h3>Bachelor of Technology (B.Tech), Electrical and Electronics Engineering</h3><p>VSM College of Engineering, Ramachandrapuram (affiliated to JNTUK), 2017 - 2020</p></div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="wrap">
+            <div class="contact glass">
+                <h2>Let’s connect.</h2>
+                <p>Let’s talk automation, APIs, and smarter testing. Feel free to connect on LinkedIn or reach me by email.</p>
+                <div class="row" style="justify-content:center">
+                    <a class="btn btn-ghost" href="https://www.linkedin.com/in/ravikishore-karri-741b1a24a/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+                    <a class="btn btn-ghost" href="https://github.com/ravikishore2503" target="_blank" rel="noopener noreferrer">View GitHub</a>
+                    <a class="btn btn-ghost" href="mailto:ravikishore2503@gmail.com">Email me</a>
+                </div>
+                <p class="contact-email">Email: <a href="mailto:ravikishore2503@gmail.com">ravikishore2503@gmail.com</a></p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Ravi Kishore Karri</span><a href="#top">Back to top</a></div></footer>
+
+<script>
+(function(){
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  var menuButton=document.querySelector('.menu-toggle');
+  var menu=document.getElementById('primary-menu');
+  if(menuButton && menu){
+    menuButton.addEventListener('click',function(){
+      var isOpen=menu.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded',String(isOpen));
+      menuButton.textContent=isOpen?'Close':'Menu';
+    });
+    menu.querySelectorAll('a').forEach(function(link){
+      link.addEventListener('click',function(){
+        menu.classList.remove('open');
+        menuButton.setAttribute('aria-expanded','false');
+        menuButton.textContent='Menu';
+      });
+    });
+  }
+  var b=document.querySelectorAll('.tabs button'),p=document.querySelectorAll('.proj');
+  b.forEach(function(x){x.addEventListener('click',function(){
+    var f=x.dataset.f;
+    b.forEach(function(y){y.setAttribute('aria-pressed',y===x?'true':'false')});
+    p.forEach(function(c){c.hidden=!(f==='all'||c.dataset.t===f)});
+  })});
+})();
+</script>
+</body>
+</html>
